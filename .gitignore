@@ -1,0 +1,12 @@
+# Python venv
+backend/venv/
+
+# Node modules
+node_modules/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Env files
+.env
